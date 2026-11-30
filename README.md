@@ -16,12 +16,4 @@ market-making and microstructure research.
 - Storage and ops: PostgreSQL + ClickHouse + Parquet/Arrow, PG→CH sync, supervisord deployment,
   Breakpad crash triage, SDK packaging with head pruning and isolated rebuild verification
 
-**Public repos** — my own code, not forks
-
-| Repo | What it does |
-|---|---|
-| [`SQL_POOL`](https://github.com/kangseung/SQL_POOL) | Connection pool for PostgreSQL and ClickHouse (C) |
-| [`CTP_max_limit_order`](https://github.com/kangseung/CTP_max_limit_order) | CTP per-product position-limit lookup (Python) |
-| [`IBtest`](https://github.com/kangseung/IBtest) | Interactive Brokers API experiments (C++) |
-
 **Stack:** C++20, Python, SQL/Shell · PostgreSQL, ClickHouse, Parquet · CMake, Catch2, ZeroMQ, FlatBuffers
