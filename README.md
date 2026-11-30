@@ -20,7 +20,6 @@ market-making and microstructure research.
 
 | Repo | What it does |
 |---|---|
-| [`HFT`](https://github.com/kangseung/HFT) | High-frequency market-making simulator: order-book ingest, execution simulator, benchmarks |
 | [`SQL_POOL`](https://github.com/kangseung/SQL_POOL) | Connection pool for PostgreSQL and ClickHouse (C) |
 | [`CTP_max_limit_order`](https://github.com/kangseung/CTP_max_limit_order) | CTP per-product position-limit lookup (Python) |
 | [`IBtest`](https://github.com/kangseung/IBtest) | Interactive Brokers API experiments (C++) |
